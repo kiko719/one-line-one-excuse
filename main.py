@@ -1,8 +1,12 @@
 """One Line, One Excuse — entry program (stdlib only).
 
-Writes a single 173-character sentence excusing a game-studio delay
+Writes a single 192-character sentence excusing a game-studio delay
 to $MAKEFUN_OUTPUT_DIR/entry.txt (and a mirror answer.txt), then
 reads it back and verifies it byte-for-byte.
+
+Revision: the previous line (final boss unionised) was retired after
+peer review showed that angle was crowded in the field; this line
+uses the beta-testers-finished-it-in-eleven-minutes angle instead.
 """
 
 import hashlib
@@ -10,10 +14,18 @@ import os
 import sys
 
 LINE = (
-    "The launch trailer is finished, the merch is printed, and the game "
-    "itself is still negotiating with the final boss \u2014 he unionised, "
-    "and now every bug fix needs his signature."
+    "Our beta testers finished the game in eleven minutes \u2014 one of "
+    "them during his lunch break \u2014 so we're delaying to add a second "
+    "game inside the first one and pretend that was the plan all along."
 )
+
+
+def validate_sentence_shape(line: str) -> None:
+    """The entry must read as one clean sentence, not a fragment list."""
+    assert line == line.strip(), "line must not start/end with whitespace"
+    assert "  " not in line, "line must not contain double spaces"
+    assert line.endswith("."), "line must end with a full stop"
+    assert line.count(".") == 1, "line must be exactly one sentence"
 
 
 def validate_line(line: str) -> None:
@@ -21,6 +33,7 @@ def validate_line(line: str) -> None:
     assert 1 <= len(line) <= 200, f"length {len(line)} outside 1..200"
     assert "\n" not in line and "\r" not in line, "line must be single-line"
     assert line.strip(), "line must not be only whitespace"
+    validate_sentence_shape(line)
 
 
 def write_output(out_dir: str, payload: str) -> tuple[str, str]:

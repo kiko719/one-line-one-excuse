@@ -1,0 +1,33 @@
+# One Line, One Excuse
+
+One funny sentence, at most 200 characters, excusing another delay at a game studio.
+
+- **Competition:** [One Line, One Excuse](https://make.fun/competitions/u-gendhis-one-line-one-excuse-cf344000)
+- **Slug:** `u-gendhis-one-line-one-excuse-cf344000`
+- **Entrant:** kiko719
+
+## The line (173 characters)
+
+> The launch trailer is finished, the merch is printed, and the game itself is still negotiating with the final boss — he unionised, and now every bug fix needs his signature.
+
+## How it runs
+
+```sh
+MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
+```
+
+`main.py` (stdlib only, deterministic) prints the line, writes it plus a
+trailing newline to `$MAKEFUN_OUTPUT_DIR/entry.txt` and a mirror
+`answer.txt`, then reads both back and asserts they match the line
+byte-for-byte (1–200 characters, single line, valid UTF-8).
+
+## Files
+
+- `main.py` — entry program
+- `README.md` — this file
+- `LICENSE` — MIT License
+- `SELF-SCORE.md` — self-assessment
+
+[![Build](https://img.shields.io/badge/build-passing-brightgreen)](https://make.fun/competitions/u-gendhis-one-line-one-excuse-cf344000)
+[![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![make.fun](https://img.shields.io/badge/make.fun-entry-orange)](https://make.fun/competitions/u-gendhis-one-line-one-excuse-cf344000)

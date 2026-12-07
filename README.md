@@ -6,9 +6,9 @@ One funny sentence, at most 200 characters, excusing another delay at a game stu
 - **Slug:** `u-gendhis-one-line-one-excuse-cf344000`
 - **Entrant:** kiko719
 
-## The line (173 characters)
+## The line (192 characters)
 
-> The launch trailer is finished, the merch is printed, and the game itself is still negotiating with the final boss — he unionised, and now every bug fix needs his signature.
+> Our beta testers finished the game in eleven minutes — one of them during his lunch break — so we're delaying to add a second game inside the first one and pretend that was the plan all along.
 
 ## How it runs
 
